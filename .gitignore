@@ -1,0 +1,28 @@
+# Data files (scraped CSVs can be large)
+data/
+*.csv
+
+# Trained model (if large — comment out if model.pkl < 100MB)
+# models/*.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
