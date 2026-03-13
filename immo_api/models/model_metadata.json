@@ -1,0 +1,24 @@
+{
+  "model_type": "GradientBoostingRegressor",
+  "n_estimators": 200,
+  "r2": 0.9586,
+  "mae": 22396.0,
+  "train_rows": 4800,
+  "features": [
+    "RoomCount", "LivingArea", "NumberOfFacades", "BedroomCount",
+    "BathroomCount", "ShowerCount", "ToiletCount", "ConstructionYear",
+    "PostalCode", "Fireplace", "Furnished", "Garden", "GardenArea",
+    "SwimmingPool", "Terrace", "Kitchen", "Garage", "MonthlyCharges",
+    "SurfaceOfPlot", "PEB_Num", "StateOfBuilding_Num", "TypeOfProperty_Num",
+    "Region_Num", "HouseAge", "RenovationRecency", "BedroomRatio",
+    "FZ_CIRCUMSCRIBED_FLOOD_ZONE", "FZ_CIRCUMSCRIBED_WATERSIDE_ZONE",
+    "FZ_NON_FLOOD_ZONE", "FZ_POSSIBLE_FLOOD_ZONE",
+    "FZ_POSSIBLE_N_CIRCUMSCRIBED_FLOOD_ZONE", "FZ_POSSIBLE_N_CIRCUMSCRIBED_WATERSIDE_ZONE",
+    "FZ_RECOGNIZED_FLOOD_ZONE", "FZ_RECOGNIZED_N_CIRCUMSCRIBED_FLOOD_ZONE",
+    "FZ_RECOGNIZED_N_CIRCUMSCRIBED_WATERSIDE_FLOOD_ZONE",
+    "Sale_annuity_lump_sum", "Sale_annuity_monthly_amount",
+    "Sale_annuity_without_lump_sum", "Sale_homes_to_build",
+    "Sale_residential_monthly_rent", "Sale_residential_sale"
+  ],
+  "note": "Demo model — retrain with real Immoweb data for production"
+}
